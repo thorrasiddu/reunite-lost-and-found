@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lost & Found</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="statistics.css">
+</head>
+
+<body>
+
+    <div class="body">
+
+        <header>
+            <div class="logo">
+                <span>🔎</span>
+                <h1>Lost & Found</h1>
+            </div>
+
+            <p>Find lost items. Help return them to their owners.</p>
+        </header>
+
+        <nav>
+            <div class="links">
+
+                <a class="active" href="dashboard.html">
+                    Home
+                </a>
+
+                <a href="../lost items/lost_items.html">
+                    Lost Items
+                </a>
+
+                <a href="../found items/found_items.html">
+                    Found Items
+                </a>
+
+                <a href="../myItems/myItems.html">
+                    My Items
+                </a>
+
+                <a class="report" href="../add item/add_item.html">
+                    + Report Item
+                </a>
+
+            </div>
+
+            <div class="auth-buttons" id="authButtons">
+                <a href="../../authentication/login.html" class="login-btn">Login</a>
+                <a href="../../authentication/register.html" class="register-btn">Register</a>
+                <button id="logoutBtn" class="logout-btn" style="display: none;">Logout</button>
+            </div>
+        </nav>
+
+        <section class="hero">
+
+            <h2>Find what you're looking for</h2>
+
+            <p>
+                Search lost and found items by name, location or description.
+            </p>
+
+            <div class="search">
+
+                <input
+                    id="search-input"
+                    type="text"
+                    placeholder="Search for an item..."
+                >
+
+                <button id="searchbtn">
+                    Search
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Statistics Section -->
+
+        <section class="stats-section">
+
+            <div class="stats-header">
+                <div>
+                    <p class="stats-subtitle">OVERVIEW</p>
+                    <h2>Lost & Found Statistics</h2>
+                    <p class="stats-description">
+                        Track lost, found, and returned items at a glance.
+                    </p>
+                </div>
+
+                <button class="refresh-btn" onclick="lost_found()">
+                    ↻ Refresh
+                </button>
+            </div>
+
+            <div class="stats-container">
+
+                <div class="stat-card lost-card">
+                    <div class="stat-top">
+                        <div class="stat-icon">⌕</div>
+                        <span class="stat-label">LOST ITEMS</span>
+                    </div>
+
+                    <h3 id="lostCount">—</h3>
+                    <p>Items reported as lost</p>
+
+                    <div class="stat-footer">
+                        <span class="stat-dot"></span>
+                        Lost item reports
+                    </div>
+                </div>
+
+                <div class="stat-card found-card">
+                    <div class="stat-top">
+                        <div class="stat-icon">✓</div>
+                        <span class="stat-label">FOUND ITEMS</span>
+                    </div>
+
+                    <h3 id="foundCount">—</h3>
+                    <p>Items reported as found</p>
+
+                    <div class="stat-footer">
+                        <span class="stat-dot"></span>
+                        Found item reports
+                    </div>
+                </div>
+
+                <div class="stat-card returned-card">
+                    <div class="stat-top">
+                        <div class="stat-icon">↗</div>
+                        <span class="stat-label">RETURNED ITEMS</span>
+                    </div>
+
+                    <h3 id="returnedCount">—</h3>
+                    <p>Items marked as returned</p>
+
+                    <div class="stat-footer">
+                        <span class="stat-dot"></span>
+                        Successful returns recorded
+                    </div>
+                </div>
+
+            </div>
+
+            <p id="statsMessage" class="stats-message"></p>
+
+        </section>
+
+        <!-- Recent Reports -->
+
+        <section class="recent-section">
+
+            <div class="section-header">
+
+                <div>
+                    <h3 id="recent_reports">
+                        Recent Reports
+                    </h3>
+
+                    <p>
+                        Recently reported lost and found items
+                    </p>
+                </div>
+
+            </div>
+
+            <div id="recent"></div>
+
+        </section>
+
+        <footer>
+
+            <p>
+                Lost & Found Management System
+            </p>
+
+            <span>
+                Help return things to their rightful owners.
+            </span>
+
+        </footer>
+
+    </div>
+
+    <script src="dashboard.js"></script>
+
+</body>
+
+</html>
