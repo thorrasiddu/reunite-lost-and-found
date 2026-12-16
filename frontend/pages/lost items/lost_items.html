@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lost Items</title>
+
+    <link rel="stylesheet" href="lost_items.css">
+</head>
+
+<body>
+
+    <div class="lost-items">
+
+        <h1>Lost Items</h1>
+
+        <nav>
+            <div class="links">
+                <a href="../dashboard/dashboard.html">
+                    Home
+                </a>
+
+                <a class="active" href="lost_items.html">
+                    Lost Items
+                </a>
+
+                <a href="../found items/found_items.html">
+                    Found Items
+                </a>
+                <a href="../myItems/myItems.html">
+            My Items
+            </a>
+
+                <a class="report" href="../add item/add_item.html">
+                    + Report Item
+                </a>
+            </div>
+            <div class="auth-buttons" id="authButtons">
+            <a href="../../authentication/login.html" class="login-btn">Login</a>
+            <a href="../../authentication/register.html" class="register-btn">Register</a>
+            <button id="logoutBtn" class="logout-btn" style="display: none;">Logout</button>
+        </div>
+        </nav>
+
+
+        <div class="search1">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search for an item"
+            >
+
+            <button id="searchbtn">Search</button>
+
+        </div>
+
+    </div>
+
+
+    <div id="lostitems">
+
+    </div>
+
+
+    <script src="lost_items.js"></script>
+
+</body>
+
+</html>
+

@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Found Items</title>
+
+    <link rel="stylesheet" href="found_items.css">
+</head>
+
+<body>
+
+    <div class="found-items">
+
+        <h1>Found Items</h1>
+
+        <nav>
+            <div class="links">
+            <a href="../dashboard/dashboard.html">
+                Home
+            </a>
+
+            <a href="../lost items/lost_items.html">
+                Lost Items
+            </a>
+
+            <a class="active" href="found_items.html">
+                Found Items
+            </a>
+            <a href="../myItems/myItems.html">
+            My Items
+            </a>
+            <a class="report" href="../add item/add_item.html">
+                + Report Item
+            </a>
+            </div>
+            <div class="auth-buttons" id="authButtons">
+            <a href="../../authentication/login.html" class="login-btn">Login</a>
+            <a href="../../authentication/register.html" class="register-btn">Register</a>
+            <button id="logoutBtn" class="logout-btn" style="display: none;">Logout</button>
+        </div>
+        </nav>
+
+        <div class="search">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search for an item"
+            >
+
+            <button id="searchbtn">Search</button>
+
+        </div>
+
+    </div>
+
+
+    <div id="founditems">
+
+    </div>
+
+
+    <script src="found_items.js"></script>
+
+</body>
+
+</html>
+
