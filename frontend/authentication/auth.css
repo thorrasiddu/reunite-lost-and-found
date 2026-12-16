@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+    color: #1f2937;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* ================= FORM CONTAINER ================= */
+
+.form-container {
+    width: 100%;
+    max-width: 430px;
+
+    padding: 20px;
+}
+
+
+/* ================= FORM ================= */
+
+form {
+    background-color: white;
+
+    padding: 35px;
+
+    border-radius: 16px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+
+    border: 1px solid #e5e7eb;
+}
+
+
+/* ================= HEADING ================= */
+
+form h1 {
+    text-align: center;
+
+    font-size: 30px;
+
+    color: #111827;
+
+    margin-bottom: 30px;
+}
+
+
+/* ================= LABEL ================= */
+
+form label {
+    display: block;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    color: #374151;
+
+    margin-bottom: 7px;
+}
+
+
+/* ================= INPUT ================= */
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"] {
+
+    width: 100%;
+
+    padding: 12px 14px;
+
+    border: 1px solid #d1d5db;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    outline: none;
+
+    background-color: #fff;
+
+    margin-bottom: 18px;
+
+    transition: 0.2s;
+}
+
+
+/* INPUT FOCUS */
+
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form input[type="password"]:focus {
+
+    border-color: #2563eb;
+
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+
+/* ================= BUTTON ================= */
+
+#button {
+
+    width: 100%;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background-color: #2563eb;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+    margin-top: 5px;
+}
+
+
+#button:hover {
+    background-color: #1d4ed8;
+
+    transform: translateY(-1px);
+}
+
+
+#button:active {
+    transform: translateY(0);
+}
+
+
+/* ================= BOTTOM TEXT ================= */
+
+form p {
+
+    text-align: center;
+
+    margin-top: 22px;
+
+    font-size: 14px;
+
+    color: #6b7280;
+}
+
+
+form p a {
+
+    color: #2563eb;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+
+form p a:hover {
+    text-decoration: underline;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 500px) {
+
+    .form-container {
+        width: 92%;
+        padding: 10px;
+    }
+
+    form {
+        padding: 25px 20px;
+    }
+
+    form h1 {
+        font-size: 26px;
+    }
+}
