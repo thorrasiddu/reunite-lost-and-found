@@ -1,0 +1,442 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* ================= GLOBAL ================= */
+
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --primary-light: #eff6ff;
+    --heading: #172554;
+    --text: #475569;
+    --muted: #64748b;
+    --border: #dbe3ef;
+    --background: #f8fafc;
+    --white: #ffffff;
+    --success: #059669;
+    --danger: #dc2626;
+    --radius: 12px;
+    --shadow: 0 8px 30px rgba(15, 23, 42, 0.07);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background:
+        radial-gradient(ellipse at top right, #dbeafe 0%, transparent 40%),
+        var(--background);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ================= MAIN CONTAINER ================= */
+
+.form-report {
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* ================= NAVIGATION ================= */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 5%;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.03);
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 13px;
+    border-radius: 9px;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background 0.2s, color 0.2s;
+}
+
+.links a:hover {
+    color: var(--primary);
+    background: var(--primary-light);
+}
+
+.links a.active {
+    background: var(--primary);
+    color: white;
+}
+
+.links a.report {
+    background: var(--primary);
+    color: white;
+    box-shadow: 0 3px 8px rgba(37, 99, 235, 0.16);
+}
+
+.links a.report:hover {
+    background: var(--primary-dark);
+}
+
+/* ================= AUTH BUTTONS ================= */
+
+.auth-buttons {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+.auth-buttons a,
+.auth-buttons button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 40px;
+    padding: 9px 16px;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.login-btn {
+    background: white;
+    border-color: #cbd5e1 !important;
+    color: var(--heading);
+}
+
+.login-btn:hover {
+    color: var(--primary);
+    border-color: var(--primary) !important;
+    background: var(--primary-light);
+}
+
+.register-btn {
+    background: var(--success);
+    color: white;
+}
+
+.register-btn:hover {
+    background: #047857;
+    transform: translateY(-1px);
+}
+
+.logout-btn {
+    background: var(--danger);
+    color: white;
+}
+
+.logout-btn:hover {
+    background: #b91c1c;
+}
+
+/* ================= REPORT FORM ================= */
+
+#form {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    width: min(100% - 32px, 700px);
+    margin: 42px auto 60px;
+    padding: 38px 42px;
+    background: var(--white);
+    border: 1px solid #e8edf5;
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+}
+
+/* Form heading */
+
+#form h1 {
+    position: relative;
+    margin-bottom: 30px;
+    padding-bottom: 18px;
+    color: var(--heading);
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+}
+
+#form h1::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 55px;
+    height: 4px;
+    border-radius: 5px;
+    background: var(--primary);
+}
+
+/* ================= FORM LABELS ================= */
+
+#form label {
+    display: block;
+    margin: 0 0 8px;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* ================= INPUTS AND SELECT ================= */
+
+#form input:not([type="file"]),
+#form select,
+#form textarea {
+    display: block;
+    width: 100%;
+    margin-bottom: 22px;
+    padding: 13px 15px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    outline: none;
+    background: #ffffff;
+    color: var(--heading);
+    font-size: 14px;
+    transition: border-color 0.2s, box-shadow 0.2s,
+        background 0.2s;
+}
+
+#form input::placeholder,
+#form textarea::placeholder {
+    color: #94a3b8;
+}
+
+#form input:not([type="file"]):hover,
+#form select:hover,
+#form textarea:hover {
+    border-color: #cbd5e1;
+}
+
+#form input:not([type="file"]):focus,
+#form select:focus,
+#form textarea:focus {
+    border-color: #60a5fa;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.09);
+}
+
+#form select {
+    cursor: pointer;
+    appearance: auto;
+}
+
+#form textarea {
+    min-height: 125px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+/* Date field */
+
+#form input[type="date"] {
+    color: var(--text);
+    cursor: pointer;
+}
+
+/* ================= IMAGE UPLOAD ================= */
+
+#form input[type="file"] {
+    display: block;
+    width: 100%;
+    margin-bottom: 27px;
+    padding: 17px;
+    border: 1px dashed #93c5fd;
+    border-radius: 10px;
+    background: #f8fbff;
+    color: var(--muted);
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+#form input[type="file"]:hover {
+    background: #eff6ff;
+    border-color: var(--primary);
+}
+
+#form input[type="file"]::file-selector-button {
+    margin-right: 12px;
+    padding: 9px 13px;
+    border: none;
+    border-radius: 7px;
+    background: #dbeafe;
+    color: #1d4ed8;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#form input[type="file"]::file-selector-button:hover {
+    background: #bfdbfe;
+}
+
+/* ================= SUBMIT BUTTON ================= */
+
+#btn {
+    width: 100%;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 5px 12px rgba(37, 99, 235, 0.17);
+    transition: transform 0.2s, box-shadow 0.2s,
+        background 0.2s;
+}
+
+#btn:hover {
+    background: linear-gradient(135deg, #1d4ed8, #1e40af);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.23);
+}
+
+#btn:active {
+    transform: translateY(0);
+}
+
+/* ================= FOCUS ACCESSIBILITY ================= */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 900px) {
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .auth-buttons {
+        margin-left: 0;
+    }
+
+    #form {
+        width: min(100% - 40px, 700px);
+    }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 600px) {
+    nav {
+        position: relative;
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .links {
+        justify-content: center;
+        width: 100%;
+        gap: 4px;
+    }
+
+    .links a {
+        padding: 8px 9px;
+        font-size: 12px;
+    }
+
+    .auth-buttons {
+        justify-content: center;
+        width: 100%;
+    }
+
+    #form {
+        width: calc(100% - 24px);
+        margin: 24px auto 35px;
+        padding: 25px 20px;
+        border-radius: 14px;
+    }
+
+    #form h1 {
+        font-size: 25px;
+        margin-bottom: 25px;
+    }
+
+    #form input:not([type="file"]),
+    #form select,
+    #form textarea {
+        padding: 12px;
+        margin-bottom: 19px;
+        font-size: 14px;
+    }
+
+    #form input[type="file"] {
+        padding: 13px;
+    }
+
+    #btn {
+        padding: 14px;
+    }
+}
+
+/* ================= SMALL PHONES ================= */
+
+@media (max-width: 420px) {
+    .links {
+        gap: 2px;
+    }
+
+    .links a {
+        padding: 7px;
+        font-size: 11px;
+    }
+
+    #form {
+        padding: 22px 15px;
+    }
+
+    #form h1 {
+        font-size: 23px;
+    }
+}

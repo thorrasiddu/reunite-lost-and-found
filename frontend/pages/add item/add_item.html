@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Report an Item</title>
+
+    <link rel="stylesheet" href="add_item.css">
+</head>
+
+<body>
+
+    <div class="form-report">
+
+        <nav>
+            <div class="links">
+            <a href="../dashboard/dashboard.html">
+                Home
+            </a>
+
+            <a href="../lost items/lost_items.html">
+                Lost Items
+            </a>
+
+            <a href="../found items/found_items.html">
+                Found Items
+            </a>
+            <a href="../myItems/myItems.html">
+            My Items
+            </a>
+
+            <a class="report active" href="add_item.html">
+                + Report Item
+            </a>
+            </div>
+            <div class="auth-buttons" id="authButtons">
+            <a href="../../authentication/login.html" class="login-btn">Login</a>
+            <a href="../../authentication/register.html" class="register-btn">Register</a>
+            <button id="logoutBtn" class="logout-btn" style="display: none;">Logout</button>
+        </div>
+        </nav>
+
+
+        <form id="form">
+
+            <h1>Report an Item</h1>
+
+
+            <label>Type :</label>
+
+            <select id="type">
+                <option selected>Select</option>
+                <option>Lost</option>
+                <option>Found</option>
+            </select>
+
+
+            <label>Item Name :</label>
+
+            <input
+                type="text"
+                placeholder="Item name"
+                id="name"
+            >
+
+
+            <label>Item Description :</label>
+
+            <textarea
+                placeholder="Item description"
+                id="description"
+            ></textarea>
+
+
+            <label>Location :</label>
+
+            <input
+                type="text"
+                placeholder="Location"
+                id="location"
+            >
+
+
+            <label>Date :</label>
+
+            <input
+                type="date"
+                id="date"
+            >
+
+
+            <label>Contact :</label>
+
+            <input
+                type="text"
+                placeholder="Contact information"
+                id="contact"
+            >
+
+
+            <label>Upload Image :</label>
+
+            <input
+                id="image-upload"
+                type="file"
+                accept="image/*"
+            >
+
+
+            <button id="btn" type="submit">
+                Submit Report
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <script src="add_item.js"></script>
+
+</body>
+
+</html>
+
